@@ -1,0 +1,19 @@
+[
+  "tests/test_services.py::test_add_book",
+  "tests/test_services.py::test_available_books",
+  "tests/test_services.py::test_double_issue",
+  "tests/test_services.py::test_issue_adds_reader_loan",
+  "tests/test_services.py::test_issue_marks_unavailable",
+  "tests/test_services.py::test_issue_unknown_book",
+  "tests/test_services.py::test_issue_unknown_reader",
+  "tests/test_services.py::test_overdue_generator",
+  "tests/test_services.py::test_reader_limit",
+  "tests/test_services.py::test_register_reader",
+  "tests/test_services.py::test_remove_book",
+  "tests/test_services.py::test_remove_missing_book",
+  "tests/test_services.py::test_return_book",
+  "tests/test_services.py::test_return_restores_reader_limit",
+  "tests/test_services.py::test_return_without_loan",
+  "tests/test_services.py::test_search_author",
+  "tests/test_services.py::test_search_title"
+]
